@@ -1,0 +1,792 @@
+@charset "utf-8";
+*{
+	font-family: 'Hiragino Kaku Gothic ProN','ヒラギノ角ゴ ProN W3',YuGothic,'Yu Gothic','ヒラギノ角ゴ StdN','Hiragino Kaku Gothic StdN',sans-serif;
+}
+img{
+	display: block;
+	width: 100%;
+	height: auto;
+}
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; 
+    
+}
+body{
+	margin: 0 auto;
+}
+.pc { display: block !important; }
+.sp { display: none !important; }
+.note { display: none !important; }
+ 
+/* スマートフォンで見たときは"sp"のclassがついた画像が表示される */
+@media only screen and (max-width: 767px) {
+    .pc { display: none !important; }
+	.sp { display: block !important; }
+	.note { display: none !important; }
+	.pc_fv { display: none !important; }
+}
+h1,h2{
+	margin: 0;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.pc_fv { display: none !important; }
+	.note { display: block !important; }
+}
+/* ---------------------ヘッダー---------------------- */
+
+header {
+	padding: 0.5% 10vw;
+	display: flex;
+    align-items: center;
+	justify-content: space-around;
+}
+.mf_log{
+	width: 20%;
+}
+.head_tel{
+	width: 16%;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.mf_log{
+		width: 25%;
+	}
+	.head_tel{
+		width: 22%;
+	}	
+}
+@media only screen and (max-width: 767px){
+header {
+	padding: 1%;
+	justify-content: space-around;
+}
+header >div {
+	width: 45%;
+	margin-left: 1.5%;
+}
+.mf_log{
+	width: 55%;
+}
+.head_tel{
+	width: 40%;
+}	
+}
+/* ---------------------CTAエリア---------------------- */
+.cta_area_wrap {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 4%;
+    margin-bottom: 5%;
+}
+
+.cta_inner {
+    position: absolute;
+    display: flex;
+    align-items: flex-end;
+    top: 47%;
+    max-width: 1100px;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    gap: 1%;
+}
+.cta_inner img{
+	position: relative;
+	z-index: 10;
+}
+.cta_tell a::before,
+.cta_tell a::after {
+  content: "";
+    position: absolute;
+    width: 44%;
+    height: 68%;
+    top: 24%;
+    left: 2%;
+    border-radius: 79px;
+    transform: translate3d(0, 0, 0);
+}
+.cta_tell a::before {
+  animation: aura 4s ease-out infinite;
+}
+.cta_tell a::after,
+.cta02 a::after {
+  animation: aura 4s ease-out 1.5s infinite;
+}
+.cta_tell a::before,
+.cta_tell a::after {
+  background: #ff7200;
+}
+.cta_line a::before,
+.cta_line a::after {
+    content: "";
+    position: absolute;
+    width: 44%;
+    height: 64%;
+    top: 30%;
+    left: 52%;
+    border-radius: 79px;
+    transform: translate3d(0, 0, 0);
+}
+.cta_line a::before {
+  animation: aura 4s ease-out infinite;
+}
+.cta_line a::after,
+.cta02 a::after {
+  animation: aura 4s ease-out 1.5s infinite;
+}
+.cta_line a::before,
+.cta_line a::after {
+  background: #22ba4f;
+}
+
+@keyframes aura {
+  0% {
+    transform: scale(0.95);
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.1;
+  }
+  to {
+    transform: scale(1.2, 1.5);
+    opacity: 0;
+  }
+}
+@keyframes aura2 {
+  0% {
+    transform: scale(0.95);
+    opacity: 1;
+  }
+  90% {
+    opacity: 0.1;
+  }
+  to {
+    transform: scale(1.1, 1.2);
+    opacity: 0;
+  }
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.cta_area_wrap {
+		max-width: 850px;
+		padding: 0 2%;
+	}
+	.cta_inner {
+		max-width: 800px;
+	}
+}
+@media only screen and (max-width: 767px){
+	.cta_area_wrap{
+		margin: 10% 2%;
+	}
+	.cta_inner{
+        display: block;
+        top: 33%;
+        width: 90%;
+		left: 0;
+        right: 0;
+        margin: 0 auto;
+	}
+	.cta_inner .cta_m{
+		margin-bottom: 2%;
+	}
+	.cta_line a::before,
+	.cta_line a::after {
+        width: 93%;
+        height: 36%;
+        top: 61%;
+        left: 4%;
+}
+.cta_tell a::before,
+.cta_tell a::after {
+	width: 93%;
+	height: 36%;
+	top: 14%;
+	left: 4%;
+}
+}
+
+/* ---------------------1億円保証---------------------- */
+.guarantee{
+	background-color: #fffdec;
+	position: relative;
+}
+.guarantee_inner{
+	max-width: 700px;
+	margin: 0 auto;
+	padding-top: 5%;
+	padding-bottom: 5%;
+}
+@media only screen and (max-width: 767px){
+
+}
+/* ---------------------料金について---------------------- */
+.fee_wrap{
+	background-color: #f6fdff;
+	padding: 5% 0;
+}
+.price_ttl{
+	max-width: 900px;
+	margin: 0 auto;
+}
+.price_point3{
+	max-width: 900px;
+	margin: 0 auto;
+	margin-top: 2%;
+	margin-bottom: 2%;
+}
+.fee{
+	max-width: 800px;
+	margin: 0 auto;	
+	margin-top: 2%;
+	margin-bottom: 2%;
+}
+@media only screen and (max-width: 767px){
+	
+}
+/* ---------------------可能です！---------------------- */
+.possible_wrap{
+    background-image: url(../img/possible_bg_pc.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+    position: relative;
+    width: 100%;
+    height: 85vh;
+}
+.possible_ttl{
+	max-width: 800px;
+	margin: 0 auto;
+	padding-top: 5%;
+}
+.slider_possible{
+	width: 60%;
+	margin: 0 auto;
+	margin-top: 2%;
+}
+.slider_possible .slick-slide {
+    transform: scale(0.9);
+    opacity: 0.5;
+}
+.slider_possible .slick-slide.slick-center {
+    transform: scale(1);
+    opacity: 1;
+}
+.slick-next:before {
+    background: url(../img/arrow_right.png) !important;
+    background-size: contain !important;
+    opacity: 1 !important;
+}
+.slick-next {
+    right: 7% !important;
+    top: 43%;
+	z-index: 10;
+}
+.slick-prev:before {
+    background: url(../img/arrow_left.png) !important;
+    background-size: contain !important;
+    opacity: 1 !important;
+}
+.slick-prev {
+    left: 3% !important;
+    top: 43%;
+	z-index: 10;
+}
+.slick-arrow:before {
+    content: "" !important;
+    width: 60px !important;
+    height: 60px !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+	z-index:10 ;
+}
+.slick-prev, .slick-next {
+    top: 39%!important;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.slider_possible{
+		width: 100%;
+		margin: 0 auto;
+		margin-top: 2%;
+		padding-bottom: 5%;
+	}
+}
+@media only screen and (max-width: 767px){
+	.possible_wrap{
+		background-image: url(../img/possible_bg_sp.jpg);
+		background-size: cover;
+		background-repeat: no-repeat;
+		background-position: center;
+		position: relative;
+		padding-top: 20%;
+		height: 64vh;
+	}
+	.possible_ttl{
+		width: 90%;
+		margin: 0 auto;
+		padding-top: 5%;
+	}
+	.slider_possible {
+		position: relative; /* relativeにすることで、possible_wrapのrelativeに従う */
+		z-index: 1; 
+		transform: translate3d(0,10%,0);
+	}
+	.slider_possible{
+		width: 95%;
+		margin: 0 auto;
+		margin-top: 2%;
+		padding-bottom: 5%;
+	}
+	.slider_possible img{
+		width: 47%;
+		margin: 0 auto;
+	}
+	.slick-arrow:before {
+		content: "" !important;
+		width: 40px !important;
+		height: 40px !important;
+		position: absolute;
+		top: 0;
+		left: 0;
+		z-index:10 ;
+	}
+	.slick-next {
+		right: 4% !important;
+	}
+	.slick-prev {
+		left: -1% !important;
+	}
+}
+/* ---------------------声---------------------- */
+.voice_wrap{
+	background-color: #daf5ff;
+	padding: 5% 0;
+}
+.voice_ttl{
+	max-width: 1000px;
+	margin: 0 auto;
+}
+.slider_voice{
+	width: 70%;
+	margin: 0 auto;
+}
+.slider_voice .slick-slide {
+    transform: scale(0.9);
+    opacity: 0.5;
+}
+.slider_voice .slick-slide.slick-center {
+    transform: scale(1);
+    opacity: 1;
+}
+.slider_voice img{
+	width: 95%;
+	margin: 0 auto;
+}
+.slider_voice .slick-prev, .slider_voice .slick-next {
+	top: 41% !important;
+}
+.voice_txt{
+	max-width: 800px;
+	margin: 0 auto;
+	margin-top: 5%;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.slider_voice{
+		width: 76%;
+		margin: 0 auto;
+		padding-bottom: 5%;
+	}
+	.slider_voice img {
+		width: 90%;
+	}
+}
+@media only screen and (max-width: 767px){
+	.voice_wrap{
+		padding: 15% 0;
+		height: auto;
+	}
+	.voice_ttl{
+		width: 90%;
+	}
+	.slider_voice{
+		position: relative; /* relativeにすることで、possible_wrapのrelativeに従う */
+		z-index: 1; 
+		width: 95%;
+		transform: translate3d(0,0%,0);
+	}
+	.slider_voice img{
+		width: 48%;
+		margin: 0 auto;
+	}
+	.slider_voice .slick-prev, .slider_voice .slick-next {
+		top: 41% !important;
+	}
+	.voice_txt{
+		width: 90%;
+		margin-top: 13%;
+	}
+}
+/* ---------------------エリア---------------------- */
+.area_wrap{
+	background-image: url(../img/map_bg_pc.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	position: relative;
+	padding-bottom: 5%;
+}
+.map{
+	max-width: 1100px;
+	margin: 0 auto;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.map{
+		max-width: 900px;
+	}
+}
+@media only screen and (max-width: 767px){
+	.area_wrap{
+		background-image: none;
+	}
+}
+/* ---------------------セットでお得---------------------- */
+.profit{
+	max-width: 900px;
+	margin: 0 auto;
+}
+.profit_wrap{
+	margin: 5% 2%;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.profit{
+		max-width: 800px;
+	}
+}
+/* ---------------------寄り添った---------------------- */
+.cuddling_wrap{
+	background-image: url(../img/cuddling_bg.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	padding: 5% 0;
+}
+.cuddling{
+	max-width: 800px;
+	margin: 0 auto;
+}
+.cuddling_inner{
+	max-width: 1300px;
+	margin: 0 auto;
+	margin-top: 2%;
+	margin-bottom: 2%;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.cuddling{
+		width: 70%;
+	}
+	.cuddling_inner{
+		width: 95%;
+	}
+}
+@media only screen and (max-width: 767px){
+	.cuddling_wrap{
+		background-image: none;
+		padding: 0;
+	}
+}
+/* ---------------------流れ---------------------- */
+.flow_wrap{
+	background-color: #daf5ff;
+	padding: 5% 2%;
+}
+.flow_ttl{
+	max-width: 800px;
+	margin: 0 auto;
+	margin-bottom: 3%;
+}
+.flow_inner{
+	max-width: 1100px;
+	margin: 0 auto;
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.flow_inner {
+		max-width: 1000px;
+	}
+}
+@media only screen and (max-width: 767px){
+	.flow_wrap{
+		padding: 0;
+	}
+}
+
+/* ---------------------運営者の想い---------------------- */
+.thought_wrap {
+    background-color: #024ca5;
+    position: relative;
+    overflow: hidden;
+    padding: 2% 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.thought_ttl {
+    max-width: 400px;
+    margin: 0 auto;
+    padding-bottom: 2%;
+}
+.accordion {
+    position: relative;
+    padding: 3% 0;
+    background-color: #fff;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 250px; /* Completely round sides */
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, border-radius 0.3s ease-out; /* Smooth transition */
+}
+.accordion-content {
+    max-height: 100px; /* Initial height */
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    position: relative;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 20px; /* Ensure content doesn't overflow when expanded */
+}
+.accordion-content p {
+    margin: 10px 0;
+}
+.accordion-content::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1));
+    pointer-events: none;
+}
+.accordion-toggle {
+    display: block;
+    width: 15%;
+	margin: 0 auto;
+    padding: 10px;
+    background-color: #024ca5;
+	color: #fff;
+	font-weight: bold;
+	border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+	border: none;
+    font-size: 16px;
+    margin-top: 10px;
+}
+/* Add expanded state */
+.accordion.expanded {
+    max-height: 1000px; /* Adjust according to your content height */
+    border-radius: 250px; /* Keep the corners rounded */
+}
+@media (min-width: 766px) and (max-width: 1400px){
+	.thought_ttl {
+		max-width: 300px;
+	}
+}
+@media only screen and (max-width: 767px){
+	.thought_ttl{
+		width: 70%;
+	}
+	.accordion {
+        padding: 6% 0;
+		width: 95%;
+		border-radius: 150px; /* Completely round sides */
+	}
+	.accordion-content {
+		max-height: 100px;
+		font-size: 16px;
+	}
+	.accordion-toggle {
+		width: 40%;
+	}
+	.accordion.expanded {
+		max-height: 1300px; /* Adjust according to your content height */
+		border-radius: 250px; /* Keep the corners rounded */
+	}
+}
+/* ---------------------フッター---------------------- */
+footer{
+	background-color: #b3b3b3;
+	padding: 3% 0;
+	text-align: center;
+}
+footer .footer_logo{
+	width: 20%;
+	margin: 0 auto;
+}
+footer p{
+	color: #fff;
+}
+footer a{
+	color: #fff;
+}
+@media only screen and (max-width: 767px){
+	footer{
+		padding: 6% 0;
+	}
+	.finish{
+		padding-bottom: 25%;
+	}
+	footer .footer_logo{
+		width: 60%;
+	}
+}
+/* ---------------------追従---------------------- */
+.floating_inner {
+    position: fixed;
+    bottom: 0px;
+    text-align: center;
+    z-index: 99999;
+    transition: 0.5s;
+    display: flex;
+    max-width: 800px;
+    right: 0;
+    gap: 3px;
+}
+.floating_position {
+    position: relative;
+}
+
+.follow_ab {
+    position: absolute;
+    display: flex;
+    top: 46%;
+    gap: 1%;
+    left: 0;
+    right: 0;
+    justify-content: center;
+}
+
+.shiny-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.shiny-btn::after {
+    content: '';
+    position: absolute;
+    top: -100px;
+    left: -100px;
+    width: 50px;
+    height: 50px;
+	background-image: linear-gradient(100deg,  rgba(255, 255, 255, 0) 10%, rgba(255, 255, 255, 1) 100%, rgba(255, 255, 255, 0) 0%);
+    animation: shiny 3s infinite;
+	animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes shiny {
+    0% {
+        transform: scale(0) rotate(25deg);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1) rotate(25deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(50) rotate(25deg);
+        opacity: 0;
+    }
+}
+
+@media only screen and (max-width: 767px){
+	.follow_ab {
+		padding: 0 2%;
+	}
+	
+}
+/* ---------------------離脱ポップ---------------------- */
+.madal_container {
+    background: rgba(0, 0, 0, .7);
+    position: fixed;
+    width: 100%;
+    height: 120%;
+    display: none;
+    z-index: 10000;
+        margin-top: -9%;
+  }
+  .madal_contents {
+      width: 29%;
+      height: auto;
+      position: absolute;
+      top: 60%;
+      left: 53%;
+      -ms-transform: translate(-50%, -50%);
+      -webkit-transform: translate(-50%, -50%);
+      transform: translate(-50%, -50%);
+  }
+  .madal_contents span {
+      cursor: pointer;
+    position: absolute;
+    top: -44px;
+    right: -12%;
+    color: #fff;
+    font-size: 2em;
+    z-index: 11111;
+    font-weight: bold;
+  }
+  .active {
+      display: block !important;
+      animation-name: fadeIn;
+      animation-duration: .2s;
+      animation-fill-mode: both;
+  }
+  @media (min-width: 766px) and (max-width: 1400px){
+	.madal_contents {
+		width: 39%;
+		top: 53%;
+	}
+  }
+  @media only screen and (max-width: 767px){
+    .madal_container {
+		margin-top: -12%;
+	  }
+	  .madal_contents {
+		  top: 44%;
+		  left: 50%;
+		  width: 82%;
+	  }
+	  .madal_contents span {
+		top: -28px;
+		right: -2%;
+	}
+  }
+  /* ---------------------プラポリ---------------------- */
+  .mb-2 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 1%;
+}
+.pp_box {
+    background: #f3f3f3;
+    padding: 20px;
+    overflow: auto;
+    font-size: 14px;
+    width: 90%;
+    margin: auto;
+    max-width: 750px;
+	margin-bottom: 5%;
+}
+@media only screen and (max-width: 767px){
+	.mb-2 {
+		font-size: 22px;
+		margin-top: 5%;
+	}
+	.pp_box{
+		margin-bottom: 10%;
+	}
+}
